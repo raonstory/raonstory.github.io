@@ -495,6 +495,195 @@ section[id] {
   transform: rotate(45deg);
 }
 
+/* ---------- 오픈 기념 첫 후기 50% 할인 이벤트 ---------- */
+.hero-event {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 26px;
+  padding: 10px 20px 10px 14px;
+  border: 1px solid var(--gold-2);
+  border-radius: 999px;
+  background: linear-gradient(135deg, #FFFDF8 0%, #FBF4E6 100%);
+  box-shadow: 0 8px 20px rgba(176, 141, 87, 0.16);
+  font-size: 14px;
+  color: var(--ink);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-event:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(176, 141, 87, 0.24);
+}
+
+.hero-event-tag {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--gold-2), var(--gold));
+  color: #fff;
+  font-family: var(--serif2);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+}
+
+.hero-event-text {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.hero-event-arrow {
+  color: var(--gold);
+  transition: transform 0.2s ease;
+}
+
+.hero-event:hover .hero-event-arrow {
+  transform: translateX(3px);
+}
+
+.event-banner {
+  position: relative;
+  overflow: hidden;
+  margin: 0 0 34px;
+  padding: 34px 32px 32px;
+  border: 1px solid var(--gold-2);
+  border-radius: 22px;
+  background:
+    radial-gradient(ellipse 70% 80% at 50% 0%, rgba(201, 169, 110, 0.16) 0%, rgba(201, 169, 110, 0) 70%),
+    linear-gradient(135deg, #FFFDF8 0%, #FBF4E4 55%, #F6ECD6 100%);
+  box-shadow: 0 16px 38px rgba(176, 141, 87, 0.16);
+  text-align: center;
+}
+
+.event-banner::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border: 1px solid rgba(201, 169, 110, 0.35);
+  border-radius: 15px;
+  pointer-events: none;
+}
+
+.event-ribbon {
+  position: relative;
+  display: inline-block;
+  font-family: var(--serif2);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  color: var(--gold);
+}
+
+.event-title {
+  position: relative;
+  margin-top: 10px;
+  font-family: var(--serif);
+  font-size: clamp(22px, 2.9vw, 32px);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.event-emoji {
+  display: inline-block;
+  margin-right: 2px;
+}
+
+.event-count {
+  position: relative;
+  display: inline-block;
+  margin-top: 12px;
+  padding: 5px 18px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--gold-2), var(--gold));
+  box-shadow: 0 8px 18px rgba(176, 141, 87, 0.26);
+  font-size: 13.5px;
+  color: #fff;
+  letter-spacing: 0.02em;
+}
+
+.event-count strong {
+  font-weight: 700;
+}
+
+.event-desc {
+  position: relative;
+  max-width: 620px;
+  margin: 18px auto 0;
+  font-size: 15.5px;
+  line-height: 1.9;
+  color: var(--body);
+  text-wrap: balance;
+}
+
+.event-desc strong {
+  font-family: var(--serif2);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.event-from {
+  color: var(--muted);
+  text-decoration: line-through;
+  text-decoration-color: rgba(133, 123, 110, 0.55);
+}
+
+.event-prices {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 14px;
+  margin-top: 18px;
+}
+
+.event-price {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 9px 18px;
+  border: 1px solid var(--gold-pale);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.86);
+  font-size: 13.5px;
+  color: var(--body);
+  white-space: nowrap;
+}
+
+.event-price em {
+  font-style: normal;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.event-price s {
+  color: var(--muted);
+  font-size: 12.5px;
+}
+
+.event-price b {
+  font-family: var(--serif2);
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.event-note {
+  position: relative;
+  margin-top: 16px;
+  font-size: 12.5px;
+  color: var(--muted);
+  letter-spacing: 0.01em;
+}
+
+.event-cta {
+  position: relative;
+  margin-top: 20px;
+}
+
 /* ---------- 가격 안내 ---------- */
 .pricing-grid {
   display: grid;
@@ -1394,6 +1583,60 @@ section[id] {
 
   .hero-actions .btn {
     width: 100%;
+  }
+
+  .hero-event {
+    gap: 8px;
+    margin-top: 20px;
+    padding: 8px 14px 8px 10px;
+    font-size: 12.5px;
+    max-width: 100%;
+  }
+
+  .hero-event-tag {
+    padding: 3px 8px;
+    font-size: 9px;
+    letter-spacing: 0.12em;
+    flex-shrink: 0;
+  }
+
+  .hero-event-text {
+    text-align: left;
+    line-height: 1.45;
+  }
+
+  .event-banner {
+    margin-bottom: 24px;
+    padding: 28px 18px 26px;
+    border-radius: 18px;
+  }
+
+  .event-banner::before {
+    inset: 7px;
+    border-radius: 12px;
+  }
+
+  .event-desc {
+    font-size: 14px;
+    line-height: 1.85;
+  }
+
+  .event-desc strong {
+    font-size: 15.5px;
+  }
+
+  .event-price {
+    padding: 8px 14px;
+    font-size: 12.5px;
+  }
+
+  .event-price b {
+    font-size: 14.5px;
+  }
+
+  .event-cta {
+    width: 100%;
+    max-width: 280px;
   }
 
   .btn-lg {
