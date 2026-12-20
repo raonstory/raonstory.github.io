@@ -541,6 +541,10 @@ section[id] {
   transform: translateX(3px);
 }
 
+#event {
+  scroll-margin-top: 96px;
+}
+
 .event-banner {
   position: relative;
   overflow: hidden;
