@@ -1608,6 +1608,151 @@ section[id] {
   color: #9A9184;
 }
 
+/* ---------- 자주 묻는 질문 (FAQ) ---------- */
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: linear-gradient(180deg, #FFFFFF 0%, var(--cream) 100%);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-item[open] {
+  border-color: var(--gold-2);
+  box-shadow: var(--shadow-md);
+}
+
+.faq-q {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 22px 26px;
+  list-style: none;
+  cursor: pointer;
+  font-family: var(--serif);
+  font-size: 17.5px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: -0.005em;
+  color: var(--ink);
+}
+
+.faq-q::-webkit-details-marker {
+  display: none;
+}
+
+.faq-q::before {
+  content: "Q";
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border: 1px solid var(--gold-pale);
+  border-radius: 50%;
+  background: var(--ivory);
+  font-family: var(--serif2);
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gold);
+}
+
+.faq-q::after {
+  content: "";
+  flex-shrink: 0;
+  width: 9px;
+  height: 9px;
+  margin-left: auto;
+  border-right: 1.6px solid var(--gold);
+  border-bottom: 1.6px solid var(--gold);
+  transform: rotate(45deg);
+  transition: transform 0.25s ease;
+}
+
+.faq-item[open] .faq-q::after {
+  transform: rotate(-135deg);
+}
+
+.faq-a {
+  padding: 0 26px 24px 70px;
+}
+
+.faq-a p {
+  font-size: 14.8px;
+  line-height: 1.85;
+  color: var(--body);
+}
+
+.faq-item[open] .faq-a {
+  animation: faqFade 0.28s ease;
+}
+
+@keyframes faqFade {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.faq-a strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.faq-a a {
+  color: var(--gold);
+  font-weight: 600;
+  border-bottom: 1px solid var(--gold-pale);
+}
+
+.faq-more {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+.faq-more a {
+  color: var(--gold);
+  font-weight: 600;
+  border-bottom: 1px solid var(--gold-pale);
+}
+
+@media (max-width: 560px) {
+  .faq-q {
+    gap: 12px;
+    padding: 18px 18px;
+    font-size: 16px;
+  }
+
+  .faq-q::before {
+    width: 26px;
+    height: 26px;
+    font-size: 12px;
+  }
+
+  .faq-a {
+    padding: 0 18px 20px 56px;
+  }
+
+  .faq-a p {
+    font-size: 14px;
+  }
+}
+
 /* ---------- 모션 줄이기 설정 존중 ---------- */
 @media (prefers-reduced-motion: reduce) {
   html {
