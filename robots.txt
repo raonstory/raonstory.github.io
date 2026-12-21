@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /i/
 
 Sitemap: https://raonstory.github.io/sitemap.xml
