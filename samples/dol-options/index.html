@@ -153,6 +153,28 @@ main{padding:24px 16px 6px}
 .toast{position:fixed;left:50%;bottom:92px;z-index:60;max-width:calc(100vw - 32px);padding:10px 16px;border-radius:999px;background:#2C2519;color:#FFF7E8;font-size:12px;line-height:1.45;text-align:center;box-shadow:0 8px 20px rgba(0,0,0,.2);opacity:0;pointer-events:none;transform:translate(-50%,8px);transition:opacity .2s ease,transform .2s ease}
 .toast.show{opacity:1;transform:translate(-50%,0)}
 
+/* ── 1월 무료 초대장 이벤트 ── */
+.finv-event{margin:0 0 26px;padding:20px 14px 16px;border:1.5px solid var(--gold-soft);border-radius:18px;background:radial-gradient(ellipse 80% 70% at 50% 0%,rgba(201,169,110,.18) 0%,rgba(201,169,110,0) 70%),linear-gradient(135deg,#FFFDF8 0%,#FBF4E4 55%,#F5EAD4 100%);box-shadow:0 8px 22px rgba(150,120,70,.10);text-align:center}
+.finv-ribbon{display:inline-block;font:700 9.5px/1 var(--sans);letter-spacing:.22em;color:var(--gold)}
+.finv-title{margin:8px 0 0;font:700 18px/1.42 var(--serif);letter-spacing:-.01em;color:#2A2114;word-break:keep-all}
+.finv-free{display:inline-block;margin:11px 0 0;padding:6px 15px;border-radius:999px;background:linear-gradient(135deg,#C9A96E,#B08D57);color:#fff;font-size:12.5px;line-height:1.3;box-shadow:0 6px 14px rgba(176,141,87,.26)}
+.finv-free strong{font-weight:700}
+.finv-cond{margin:9px 0 0;font-size:11.5px;color:#857967}
+.finv-steps{list-style:none;display:flex;flex-direction:column;gap:7px;margin:14px 0 0;padding:0;text-align:left}
+.finv-steps li{display:flex;align-items:flex-start;gap:8px;padding:10px 12px;border:1px solid #EADCC3;border-radius:12px;background:rgba(255,255,255,.9);font-size:12.5px;line-height:1.6;color:#4E473F;word-break:keep-all}
+.finv-steps .n{flex:none;display:inline-grid;place-items:center;width:21px;height:21px;margin-top:1px;border-radius:50%;background:linear-gradient(135deg,#C9A96E,#B08D57);color:#fff;font:700 11px/1 var(--serif)}
+.finv-steps b{color:var(--ink);font-weight:700}
+.finv-steps b.hl{color:var(--gold-deep)}
+.finv-cta{display:flex;align-items:center;justify-content:center;width:100%;min-height:50px;margin-top:14px;padding:12px 14px;border-radius:14px;background:linear-gradient(180deg,#BE9A63,#A8834D);color:#fff;font:700 14.5px/1.35 var(--serif);letter-spacing:.01em;text-decoration:none;box-shadow:0 6px 14px rgba(176,141,87,.28);word-break:keep-all}
+.finv-cta:active{transform:translateY(1px)}
+.finv-hint{margin:10px 2px 0;font-size:11px;line-height:1.6;color:#7D7262;word-break:keep-all}
+.finv-manual{margin:12px 0 0;text-align:left}
+.finv-manual summary{list-style:none;cursor:pointer;text-align:center;font-size:11px;color:var(--gold-deep)}
+.finv-manual summary::-webkit-details-marker{display:none}
+.finv-manual summary::after{content:" ▾"}
+.finv-manual[open] summary::after{content:" ▴"}
+.finv-manual pre{margin:9px 0 0;padding:11px 12px;border:1px dashed #E3D6BE;border-radius:11px;background:rgba(255,255,255,.92);font-family:var(--sans);font-size:11.5px;line-height:1.72;color:#3A3122;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere;-webkit-user-select:text;user-select:text}
+
 @media (prefers-reduced-motion:reduce){
   *{transition:none !important}
 }
@@ -367,6 +389,31 @@ main{padding:24px 16px 6px}
       </div>
     </section>
 
+    <section class="block finv-event" aria-labelledby="h-invite">
+      <span class="finv-ribbon">JANUARY DOLJANCHI · FREE INVITATION</span>
+      <h2 class="finv-title" id="h-invite"><span aria-hidden="true">🎉</span> 1월 돌잔치 예정자 모바일 초대장 무료 제작 이벤트</h2>
+      <p class="finv-free"><strong>기본 템플릿 1회 무료 제작</strong></p>
+      <p class="finv-cond">수정 1회 · 사용 후기 작성 조건</p>
+
+      <ol class="finv-steps" aria-label="신청 방법">
+        <li><span class="n" aria-hidden="true">①</span><span>아래 버튼으로 <b>카톡 신청 보내기</b> →</span></li>
+        <li><span class="n" aria-hidden="true">②</span><span>보신 <b>유튜브·블로그</b>에 <b class="hl">'신청 완료'</b> 댓글 남기면 <b class="hl">접수 확정!</b></span></li>
+      </ol>
+
+      <a class="finv-cta" id="freeInviteCta" href="https://pf.kakao.com/_xbYrDX/chat" target="_blank" rel="noopener">🎁 1월 무료 초대장 신청하기 (카톡 연결)</a>
+      <p class="finv-hint">버튼을 누르면 위에서 고른 스타일이 들어간 신청 양식이 복사되고, 카카오톡 채널 1:1 채팅이 열려요.</p>
+
+      <details class="finv-manual">
+        <summary>신청 양식 직접 복사하기</summary>
+        <pre id="inviteFormText">[1월 돌잔치 모바일 초대장 무료 신청]
+- 선택한 샘플(1~3번): 1번 (순백·금색 클래식)
+- 돌잔치 일시 / 장소(식장·홀): 
+- 아기 이름(태명) / 부모님 성함: 
+- 인사말(선택): 
+※ 유튜브/블로그 댓글에 '신청 완료'도 남겨 주세요!</pre>
+      </details>
+    </section>
+
     <footer class="foot">
       <strong>라온스토리 · RAONSTORY</strong>
       스타일 미리보기는 실제 돌잔치 모바일 초대장 예시 화면입니다. (01 하율 · 02·03 서아)
@@ -438,6 +485,7 @@ main{padding:24px 16px 6px}
     cntOnEl.textContent = String(state.on.length);
     cntOffEl.textContent = String(state.off.length);
     countEl.textContent = '스타일 ' + state.style + ' · 포함 ' + state.on.length + '개';
+    renderInviteForm();
     return text;
   }
 
@@ -540,6 +588,46 @@ main{padding:24px 16px 6px}
   document.getElementById('copyBtnBar').addEventListener('click', function () { doCopy(this); });
   document.getElementById('copyBtnFlow').addEventListener('click', function () { doCopy(this); });
 
+  /* ── 1월 무료 초대장 신청: 고른 스타일을 넣은 신청 양식 복사 + 카톡 채널 열기 ── */
+  var inviteCta = document.getElementById('freeInviteCta');
+  var inviteFormEl = document.getElementById('inviteFormText');
+
+  function buildInviteForm() {
+    var st = currentStyle();
+    var name = STYLE_NAMES[st] || '';
+    return '[1월 돌잔치 모바일 초대장 무료 신청]\n' +
+      '- 선택한 샘플(1~3번): ' + Number(st) + '번 (' + name + ')\n' +
+      '- 돌잔치 일시 / 장소(식장·홀): \n' +
+      '- 아기 이름(태명) / 부모님 성함: \n' +
+      '- 인사말(선택): \n' +
+      '※ 유튜브/블로그 댓글에 \'신청 완료\'도 남겨 주세요!';
+  }
+
+  function renderInviteForm() {
+    if (inviteFormEl) { inviteFormEl.textContent = buildInviteForm(); }
+  }
+
+  if (inviteCta) {
+    inviteCta.addEventListener('click', function () {
+      var text = buildInviteForm();
+      if (inviteFormEl) { inviteFormEl.textContent = text; }
+      try {
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          var p = navigator.clipboard.writeText(text);
+          if (p && typeof p.then === 'function') {
+            p.then(null, function () { legacyCopy(text); });
+          } else {
+            legacyCopy(text);
+          }
+        } else {
+          legacyCopy(text);
+        }
+      } catch (e) { /* 복사 실패는 무시 */ }
+      showToast('신청 양식이 복사되었어요! 카톡 채팅창에 붙여넣어 보내 주세요');
+    });
+  }
+
+  renderInviteForm();
   render();
 })();
 </script>

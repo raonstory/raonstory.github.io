@@ -259,11 +259,19 @@
           <a class="btn btn-gold btn-lg" href="#contact">제작 문의하기</a>
         </div>
 
-        <a class="hero-event" href="#event">
-          <span class="hero-event-tag">OPEN EVENT</span>
-          <span class="hero-event-text">🎉 오픈 기념 첫 후기 50% 할인 이벤트 · 선착순 3분</span>
-          <span class="hero-event-arrow" aria-hidden="true">→</span>
-        </a>
+        <div class="hero-events">
+          <a class="hero-event hero-event-free" href="#dol-invite-event">
+            <span class="hero-event-tag">JANUARY EVENT</span>
+            <span class="hero-event-text">🎁 1월 돌잔치 예정자 모바일 초대장 무료 제작 이벤트</span>
+            <span class="hero-event-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="hero-event" href="#event">
+            <span class="hero-event-tag">OPEN EVENT</span>
+            <span class="hero-event-text">🎉 오픈 기념 첫 후기 50% 할인 이벤트 · 선착순 3분</span>
+            <span class="hero-event-arrow" aria-hidden="true">→</span>
+          </a>
+        </div>
 
         <ul class="hero-facts" aria-label="라온스토리 주요 안내">
           <li>
@@ -297,6 +305,38 @@
             인생의 가장 빛나는 순간을 영상으로 담아드립니다.<br class="pc-only">
             모든 영상은 Full HD 1080p 고화질, 약 3분 안팎으로 완성됩니다.
           </p>
+        </div>
+
+        <!-- ===== 1월 돌잔치 예정자 모바일 초대장 무료 제작 이벤트 ===== -->
+        <div class="event-banner finv-banner" id="dol-invite-event" role="region" aria-labelledby="invite-title">
+          <span class="event-ribbon">JANUARY DOLJANCHI · FREE INVITATION</span>
+          <h3 class="event-title" id="invite-title"><span class="event-emoji" aria-hidden="true">🎉</span> 1월 돌잔치 예정자 모바일 초대장 무료 제작 이벤트</h3>
+          <p class="event-count"><strong>기본 템플릿 1회 무료 제작</strong></p>
+          <p class="event-desc">
+            1월에 첫돌을 맞이하는 우리 아기를 위해,<br class="pc-only">
+            라온스토리의 돌잔치 모바일 초대장을 <strong>무료</strong>로 제작해 드려요.
+          </p>
+          <p class="finv-terms">수정 1회 · 사용 후기 작성 조건</p>
+
+          <ol class="finv-steps" aria-label="신청 방법">
+            <li><span class="n" aria-hidden="true">①</span><span>아래 버튼으로 <strong>카톡 신청 보내기</strong> →</span></li>
+            <li><span class="n" aria-hidden="true">②</span><span>보신 <strong>유튜브·블로그</strong>에 <strong class="hl">'신청 완료'</strong> 댓글 남기면 <strong class="hl">접수 확정!</strong></span></li>
+          </ol>
+
+          <a class="btn btn-gold btn-lg event-cta finv-cta" id="freeInviteCta" href="https://pf.kakao.com/_xbYrDX/chat" target="_blank" rel="noopener">🎁 1월 무료 초대장 신청하기 (카톡 연결)</a>
+          <p class="finv-hint">버튼을 누르면 신청 양식이 복사되고 카카오톡 채널 1:1 채팅이 새 창으로 열려요.</p>
+
+          <details class="finv-manual">
+            <summary>신청 양식 직접 복사하기</summary>
+            <pre id="inviteFormText">[1월 돌잔치 모바일 초대장 무료 신청]
+- 선택한 샘플(1~3번): 
+- 돌잔치 일시 / 장소(식장·홀): 
+- 아기 이름(태명) / 부모님 성함: 
+- 인사말(선택): 
+※ 유튜브/블로그 댓글에 '신청 완료'도 남겨 주세요!</pre>
+          </details>
+
+          <p class="finv-preview"><a href="samples/dol-options/">초대장 스타일 1~3 미리 보고 고르기 →</a></p>
         </div>
 
         <!-- ===== 오픈 기념 첫 후기 50% 할인 이벤트 ===== -->
@@ -794,6 +834,8 @@
       <p class="footer-copy">© 2026 라온스토리. All rights reserved.</p>
     </div>
   </footer>
+
+  <div class="finv-toast" id="inviteToast" role="status" aria-live="polite"></div>
 
   <script src="assets/script.js"></script>
 </body>
