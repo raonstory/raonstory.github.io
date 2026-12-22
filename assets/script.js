@@ -34,7 +34,7 @@
   var formEl = document.getElementById('inviteFormText');
   if (!cta) return;
 
-  var TOAST_MSG = '신청 양식이 복사되었어요! 카톡 채팅창에 붙여넣고 아기 사진(10장 이내)을 함께 보내 주세요';
+  var TOAST_MSG = '신청 양식이 복사되었어요! 카톡 채팅창에 붙여넣고 아기 사진(표지컷 1장 + 갤러리 7~10장)을 함께 보내 주세요';
   var toastTimer = null;
 
   function showToast(msg) {
